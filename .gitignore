@@ -1,0 +1,17 @@
+.claude/
+.codex/
+.agents/state/
+.env
+.env.*
+*.pem
+*.key
+*.db
+*.sqlite
+*.sqlite3
+*.exe
+*.so
+*.dylib
+*.dll
+build/
+dist/
+**/testdata/fuzz/
